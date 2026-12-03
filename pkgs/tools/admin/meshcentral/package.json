@@ -70,7 +70,7 @@
     "jwt-simple": "*",
     "@mstrhakr/passport-generic-oidc": "*",
     "passport-saml": "*",
-    "ws": "5.2.3",
+    "ws": "5.2.8",
     "cbor": "5.2.0",
     "@yetzt/nedb": "*",
     "https": "*",

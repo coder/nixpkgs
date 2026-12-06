@@ -73,7 +73,7 @@
     "fast-xml-parser": "^3.17.1",
     "fuse-box": "^3.7.1",
     "prettier": "^1.18.2",
-    "terser": "^4.6.2",
+    "terser": "^4.8.2",
     "ts-node": "^8.10.2",
     "tslint": "^5.20.0",
     "tslint-config-prettier": "^1.18.0",

@@ -21,7 +21,7 @@
     "ra-test": "^3.15.0"
   },
   "dependencies": {
-    "papaparse": "^5.2.0",
+    "papaparse": "^5.7.1",
     "prop-types": "^15.7.2",
     "ra-language-chinese": "^2.0.10",
     "ra-language-german": "^3.13.4",

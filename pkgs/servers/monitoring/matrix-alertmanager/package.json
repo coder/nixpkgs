@@ -28,7 +28,7 @@
     "eslint": "^7.32.0",
     "mocha": "^9.1.1",
     "nodemon": "^2.0.12",
-    "npm-check-updates": "^11.8.5",
+    "npm-check-updates": "^23.1.0",
     "sinon": "^11.1.2"
   },
   "dependencies": {

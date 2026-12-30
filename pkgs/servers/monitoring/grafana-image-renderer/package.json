@@ -20,7 +20,7 @@
     "create-gcom-plugin-json": "ts-node scripts/createGcomPluginJson.ts ./scripts/tmp"
   },
   "dependencies": {
-    "@grpc/grpc-js": "^1.0",
+    "@grpc/grpc-js": "^1.13",
     "@grpc/proto-loader": "^0.5.4",
     "@hapi/boom": "^9.1.0",
     "chokidar": "^3.5.2",
